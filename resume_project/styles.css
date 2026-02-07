@@ -1,0 +1,52 @@
+
+body {
+  font-family: Georgia, serif;
+  background: #ffffff;
+  color: #000;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 900px;
+  margin: 40px auto;
+}
+
+header {
+  border-bottom: 2px solid #999;
+  padding-bottom: 10px;
+}
+
+.subtitle {
+  font-style: italic;
+}
+
+section {
+  margin-top: 30px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #bbb;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table, th, td {
+  border: 1px solid #000;
+}
+
+th, td {
+  padding: 6px;
+  text-align: left;
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 14px;
+}
